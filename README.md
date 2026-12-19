@@ -8,7 +8,7 @@ A data analytics project that helps a nonprofit grants committee review how disa
 
 *The interactive Arabic dashboard: filters, headline indicators, regional count/amount shares and commitments by award year for the 170-grant comparison cohort.*
 
-> **Qualified for the second stage of a data analytics hackathon** · Team Athar: Ebdaa Btawi & Lama Alhefzi · Independent study on published open data. Not produced by, affiliated with, or endorsed by the funder.
+> **Qualified for the second stage of a data analytics hackathon** · Team Athar: [Ebdaa Btawi](https://github.com/EbdaaBtawi) & [Lama Alhefzi](https://github.com/Lama-Alhefzi) · Independent study on published open data. Not produced by, affiliated with, or endorsed by the funder.
 
 ### 🔗 [Open the live dashboard](https://ebdaabtawi.github.io/athar-disability-funding-compass/dashboard/) · [Project hub](https://ebdaabtawi.github.io/athar-disability-funding-compass/)
 
@@ -352,7 +352,7 @@ This README was also prepared with AI assistance from the project's own files, a
 
 ## Team and Hackathon Achievement
 
-- **Team:** Athar (أثر): **Ebdaa Btawi** and **Lama Alhefzi**.
+- **Team:** Athar (أثر): **Ebdaa Btawi** ([@EbdaaBtawi](https://github.com/EbdaaBtawi)) and **Lama Alhefzi** ([@Lama-Alhefzi](https://github.com/Lama-Alhefzi)).
 - **Achievement:** qualified for the **second stage** of a data analytics hackathon. The stage-one package (analysis, report, AI log) is in `files/athar_submission/`; the second-stage additions (dashboard, presentation, executive brief, demo video) are in `dashboard/`, `files/phase2/` and `docs/`.
 - **Final-stage package date:** 20 November 2026.
 
