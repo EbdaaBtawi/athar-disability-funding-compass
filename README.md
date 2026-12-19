@@ -10,7 +10,11 @@ A data analytics project that helps a nonprofit grants committee review how disa
 
 > **Qualified for the second stage of a data analytics hackathon** · Team Athar: Ebdaa Btawi & Lama Alhefzi · Independent study on published open data. Not produced by, affiliated with, or endorsed by the funder.
 
-**Quick links:** [Interactive dashboard (local)](#installation-and-usage) · [Hosted version from the submission](https://athar-grants-20261030-c8d0.m-safwat3.chatgpt.site/) · [Executive report, Arabic PDF](files/athar_submission/report/executive_report_ar.pdf) · [Presentation, PDF](files/phase2/athar-presentation.pdf) · [Demo video](files/phase2/athar-demo-ar.mp4) · [Arabic README](README_AR.md)
+### 🔗 [Open the live dashboard](https://ebdaabtawi.github.io/athar-disability-funding-compass/dashboard/) · [Project hub](https://ebdaabtawi.github.io/athar-disability-funding-compass/)
+
+*Runs entirely in your browser (Python via WebAssembly). The first load downloads about 13 MB and may take a few seconds.*
+
+**More:** [Run it locally](#installation-and-usage) · [Executive report, Arabic PDF](files/athar_submission/report/executive_report_ar.pdf) · [Presentation, PDF](files/phase2/athar-presentation.pdf) · [Demo video](files/phase2/athar-demo-ar.mp4) · [Arabic README](README_AR.md)
 
 ---
 
@@ -264,7 +268,9 @@ athar-disability-funding-compass/
 
 ## Installation and Usage
 
-### 1. Run the interactive dashboard (no dependencies)
+The quickest option is the [live version on GitHub Pages](https://ebdaabtawi.github.io/athar-disability-funding-compass/dashboard/), which needs no setup.
+
+### 1. Run the interactive dashboard locally (no dependencies)
 
 Requirements: Python 3.10+ and a modern browser with WebAssembly and Web Worker support. No packages and no internet connection are needed.
 
