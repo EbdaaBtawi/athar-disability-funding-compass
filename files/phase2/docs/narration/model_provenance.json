@@ -1,0 +1,48 @@
+{
+  "model": "facebook/mms-tts-ara",
+  "revision": "afba26a4b470f9ae64aeeea91b99f080dee410de",
+  "license": "CC-BY-NC-4.0",
+  "source": "https://huggingface.co/facebook/mms-tts-ara",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "authors": "Vineel Pratap et al., Meta AI",
+  "paper": "https://arxiv.org/abs/2305.13516",
+  "purpose": "Synthetic Arabic narration for a noncommercial Athar hackathon analysis video",
+  "files": [
+    {
+      "filename": "config.json",
+      "url": "https://huggingface.co/facebook/mms-tts-ara/resolve/afba26a4b470f9ae64aeeea91b99f080dee410de/config.json",
+      "bytes": 1641,
+      "sha256": "8695749d49be938a0d4cd233a9a22f554064de7cae6c41cf48f0317bd4b86686"
+    },
+    {
+      "filename": "tokenizer_config.json",
+      "url": "https://huggingface.co/facebook/mms-tts-ara/resolve/afba26a4b470f9ae64aeeea91b99f080dee410de/tokenizer_config.json",
+      "bytes": 288,
+      "sha256": "2ac9a7f409f16bda83eabf5bad040de3e85f095ecaf81aad365a5e29dcac5db5"
+    },
+    {
+      "filename": "special_tokens_map.json",
+      "url": "https://huggingface.co/facebook/mms-tts-ara/resolve/afba26a4b470f9ae64aeeea91b99f080dee410de/special_tokens_map.json",
+      "bytes": 48,
+      "sha256": "5fb1bfa11c274509023ee9b78051eb830f80a2a1633440158c54fc346b0f4345"
+    },
+    {
+      "filename": "vocab.json",
+      "url": "https://huggingface.co/facebook/mms-tts-ara/resolve/afba26a4b470f9ae64aeeea91b99f080dee410de/vocab.json",
+      "bytes": 460,
+      "sha256": "047c0c27fa0c9acebf14dac703a082ab11494d22ad8586c330deb33a65e998a8"
+    },
+    {
+      "filename": "README.md",
+      "url": "https://huggingface.co/facebook/mms-tts-ara/resolve/afba26a4b470f9ae64aeeea91b99f080dee410de/README.md",
+      "bytes": 3975,
+      "sha256": "6273ac2d3b9d076a53b87242772800aa858c82e2138e3fdf7ef310cf4d060b07"
+    },
+    {
+      "filename": "model.safetensors",
+      "url": "https://huggingface.co/facebook/mms-tts-ara/resolve/afba26a4b470f9ae64aeeea91b99f080dee410de/model.safetensors",
+      "bytes": 145228280,
+      "sha256": "77d29c97c92a047e567fcd0002a35775849197bb78f6dcfafbb213e1c63aae0a"
+    }
+  ]
+}

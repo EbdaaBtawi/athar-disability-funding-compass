@@ -1,0 +1,380 @@
+{
+  "language": "ar",
+  "encoding": "UTF-8",
+  "cue_count": 50,
+  "alignment": "Approximate; not forced-aligned",
+  "method": "Synthesis sentence durations scaled to each exact mastered scene duration; word-proportional timing within a sentence",
+  "text_matches_exact_narration_script": true,
+  "maximum_lines_per_cue": 2,
+  "maximum_characters_per_line": 43,
+  "no_gaps_or_overlaps": true,
+  "first_cue_start_ms": 0,
+  "last_cue_end_ms": 254708,
+  "minimum_cue_seconds": 2.35,
+  "maximum_cue_seconds": 8.32,
+  "files": [
+    {
+      "name": "narration_ar.srt",
+      "offset_seconds": 0,
+      "use": "Relative to narration_full.wav"
+    },
+    {
+      "name": "narration_ar_offset_2s.srt",
+      "offset_seconds": 2,
+      "use": "For a video with a two-second opening before narration"
+    }
+  ],
+  "narration_disclosure": "Synthetic Arabic narration",
+  "cues": [
+    {
+      "number": 1,
+      "segment_id": "01_cover",
+      "start_ms": 0,
+      "end_ms": 5444,
+      "text": "نحن فريق أثر، ومشروعنا بوصلة تمويل الإعاقة."
+    },
+    {
+      "number": 2,
+      "segment_id": "01_cover",
+      "start_ms": 5444,
+      "end_ms": 10336,
+      "text": "نساعد لجنة المنح على\nمقارنة التمويل بصورة صحيحة،"
+    },
+    {
+      "number": 3,
+      "segment_id": "01_cover",
+      "start_ms": 10336,
+      "end_ms": 13393,
+      "text": "قبل أن تقرر تغيير توزيعه."
+    },
+    {
+      "number": 4,
+      "segment_id": "02_problem",
+      "start_ms": 13393,
+      "end_ms": 18487,
+      "text": "التحدي أن جمع منح برامج\nمختلفة قد يعطي قراءة مضللة."
+    },
+    {
+      "number": 5,
+      "segment_id": "02_problem",
+      "start_ms": 18487,
+      "end_ms": 23551,
+      "text": "يحتاج مدير البرامج ولجنة\nالتمويل إلى مؤشرات مرتبطة"
+    },
+    {
+      "number": 6,
+      "segment_id": "02_problem",
+      "start_ms": 23551,
+      "end_ms": 28614,
+      "text": "ببرنامج وفترة ونطاق واضح،\nوإلى سجل يفسر القرار."
+    },
+    {
+      "number": 7,
+      "segment_id": "03_data",
+      "start_ms": 28614,
+      "end_ms": 33425,
+      "text": "بدأنا بثمانية آلاف وخمس وستين منحة منشورة"
+    },
+    {
+      "number": 8,
+      "segment_id": "03_data",
+      "start_ms": 33425,
+      "end_ms": 36861,
+      "text": "لمؤسسة هنري سميث في بريطانيا."
+    },
+    {
+      "number": 9,
+      "segment_id": "03_data",
+      "start_ms": 36861,
+      "end_ms": 42060,
+      "text": "حددنا ثمانمئة وأربعًا وثلاثين\nمنحة ضمن تصنيفين للإعاقة،"
+    },
+    {
+      "number": 10,
+      "segment_id": "03_data",
+      "start_ms": 42060,
+      "end_ms": 48558,
+      "text": "ثم ثبتنا المقارنة على مئة\nوسبعين منحة في برنامج واحد،"
+    },
+    {
+      "number": 11,
+      "segment_id": "03_data",
+      "start_ms": 48558,
+      "end_ms": 51807,
+      "text": "إلى مئة وثلاث وثلاثين جهة."
+    },
+    {
+      "number": 12,
+      "segment_id": "04_method",
+      "start_ms": 51807,
+      "end_ms": 59131,
+      "text": "نظفنا التواريخ والمسافات والأنواع،\nوحفظنا كل منحة ومبلغها الأصلي."
+    },
+    {
+      "number": 13,
+      "segment_id": "04_method",
+      "start_ms": 59131,
+      "end_ms": 65094,
+      "text": "أبقينا النواقص دون تعويض،\nوالمدد الصفرية دون معدل مصطنع،"
+    },
+    {
+      "number": 14,
+      "segment_id": "04_method",
+      "start_ms": 65094,
+      "end_ms": 69732,
+      "text": "وحالات تجاوز مبلغ الطلب مع وسم للمراجعة."
+    },
+    {
+      "number": 15,
+      "segment_id": "05_finding",
+      "start_ms": 69732,
+      "end_ms": 77075,
+      "text": "في الفترة نفسها، تظهر حصة\nجنوب شرق إنجلترا من عدد المنح"
+    },
+    {
+      "number": 16,
+      "segment_id": "05_finding",
+      "start_ms": 77075,
+      "end_ms": 81749,
+      "text": "اثنين وثلاثين فاصل أربعة\nبالمئة عبر البرامج،"
+    },
+    {
+      "number": 17,
+      "segment_id": "05_finding",
+      "start_ms": 81749,
+      "end_ms": 87757,
+      "text": "وتصبح اثني عشر فاصل تسعة\nبالمئة داخل برنامج المقارنة."
+    },
+    {
+      "number": 18,
+      "segment_id": "05_finding",
+      "start_ms": 87757,
+      "end_ms": 93497,
+      "text": "وعند فصل برنامج كاونتي،\nتقترب القراءة من النسبة الأخيرة."
+    },
+    {
+      "number": 19,
+      "segment_id": "05_finding",
+      "start_ms": 93497,
+      "end_ms": 99643,
+      "text": "هذا اختلاف في تركيب المحفظة،\nولا يثبت تغير الاحتياج."
+    },
+    {
+      "number": 20,
+      "segment_id": "06_demo_overview",
+      "start_ms": 99643,
+      "end_ms": 102981,
+      "text": "هذه اللوحة تعمل فعليًا."
+    },
+    {
+      "number": 21,
+      "segment_id": "06_demo_overview",
+      "start_ms": 102981,
+      "end_ms": 108352,
+      "text": "نبدأ بمجموعة المقارنة،\nونرى عدد المنح والجهات"
+    },
+    {
+      "number": 22,
+      "segment_id": "06_demo_overview",
+      "start_ms": 108352,
+      "end_ms": 111421,
+      "text": "والالتزامات واكتمال مبلغ الطلب."
+    },
+    {
+      "number": 23,
+      "segment_id": "06_demo_overview",
+      "start_ms": 111421,
+      "end_ms": 116119,
+      "text": "يعرض الرسم حصة كل نطاق من العدد والمبلغ،"
+    },
+    {
+      "number": 24,
+      "segment_id": "06_demo_overview",
+      "start_ms": 116119,
+      "end_ms": 118469,
+      "text": "مع فصل المنح الوطنية."
+    },
+    {
+      "number": 25,
+      "segment_id": "07_demo_filter",
+      "start_ms": 118469,
+      "end_ms": 121713,
+      "text": "نختار جنوب شرق إنجلترا،"
+    },
+    {
+      "number": 26,
+      "segment_id": "07_demo_filter",
+      "start_ms": 121713,
+      "end_ms": 127390,
+      "text": "فتتحدث المؤشرات والرسوم\nإلى اثنتين وعشرين منحة."
+    },
+    {
+      "number": 27,
+      "segment_id": "07_demo_filter",
+      "start_ms": 127390,
+      "end_ms": 135710,
+      "text": "يمكننا مراجعة سجلاتها، والبحث باسم\nالجهة، وتنزيل المجموعة المحددة."
+    },
+    {
+      "number": 28,
+      "segment_id": "07_demo_filter",
+      "start_ms": 135710,
+      "end_ms": 139705,
+      "text": "ثم نعيد الضبط للمقارنة الكاملة."
+    },
+    {
+      "number": 29,
+      "segment_id": "08_demo_scenario",
+      "start_ms": 139705,
+      "end_ms": 144954,
+      "text": "في مختبر السيناريو نختار\nمزجًا بعشرين بالمئة"
+    },
+    {
+      "number": 30,
+      "segment_id": "08_demo_scenario",
+      "start_ms": 144954,
+      "end_ms": 147954,
+      "text": "باتجاه حصة عدد المنح."
+    },
+    {
+      "number": 31,
+      "segment_id": "08_demo_scenario",
+      "start_ms": 147954,
+      "end_ms": 153969,
+      "text": "تتغير المخصصات افتراضيًا\nبنحو مئة وثمانين ألف جنيه،"
+    },
+    {
+      "number": 32,
+      "segment_id": "08_demo_scenario",
+      "start_ms": 153969,
+      "end_ms": 158481,
+      "text": "بينما تبقى الميزانية\nوالتمويل الوطني ثابتين."
+    },
+    {
+      "number": 33,
+      "segment_id": "08_demo_scenario",
+      "start_ms": 158481,
+      "end_ms": 166574,
+      "text": "ننتقل بين نسب الحساسية ونراجع\nالزيادة والنقص لكل منطقة."
+    },
+    {
+      "number": 34,
+      "segment_id": "08_demo_scenario",
+      "start_ms": 166574,
+      "end_ms": 172612,
+      "text": "عدد المنح هنا افتراض سياسة،\nوليس مقياس احتياج."
+    },
+    {
+      "number": 35,
+      "segment_id": "09_scenario",
+      "start_ms": 172612,
+      "end_ms": 177395,
+      "text": "توضح السيناريوهات حجم\nالتغيير قبل أي اعتماد."
+    },
+    {
+      "number": 36,
+      "segment_id": "09_scenario",
+      "start_ms": 177395,
+      "end_ms": 181475,
+      "text": "المبلغ المتحرك ينتقل داخل\nالميزانية التاريخية نفسها،"
+    },
+    {
+      "number": 37,
+      "segment_id": "09_scenario",
+      "start_ms": 181475,
+      "end_ms": 188468,
+      "text": "ولا يمثل وفرًا ماليًا أو تمويلًا\nجديدًا أو أثرًا تحقق على الأفراد."
+    },
+    {
+      "number": 38,
+      "segment_id": "10_impact",
+      "start_ms": 188468,
+      "end_ms": 192664,
+      "text": "نقترح تجربة لدى جهة غير ربحية:"
+    },
+    {
+      "number": 39,
+      "segment_id": "10_impact",
+      "start_ms": 192664,
+      "end_ms": 199658,
+      "text": "يوثق مدير البرامج تعريف كل مقارنة،\nوتراجع اللجنة فروق التمويل،"
+    },
+    {
+      "number": 40,
+      "segment_id": "10_impact",
+      "start_ms": 199658,
+      "end_ms": 203854,
+      "text": "ثم تجمع بيانات الاحتياج والتكلفة والنتائج."
+    },
+    {
+      "number": 41,
+      "segment_id": "10_impact",
+      "start_ms": 203854,
+      "end_ms": 208461,
+      "text": "نقيس اكتمال التعريفات وتوثيق القرار أولًا،"
+    },
+    {
+      "number": 42,
+      "segment_id": "10_impact",
+      "start_ms": 208461,
+      "end_ms": 213068,
+      "text": "ثم نتابع الوصول والنتائج ببيانات مناسبة."
+    },
+    {
+      "number": 43,
+      "segment_id": "11_reuse",
+      "start_ms": 213068,
+      "end_ms": 216976,
+      "text": "التحليل والفلاتر والتصدير تعمل ببايثون،"
+    },
+    {
+      "number": 44,
+      "segment_id": "11_reuse",
+      "start_ms": 216976,
+      "end_ms": 221666,
+      "text": "مع نسخة تشغيل محلية دون اتصال."
+    },
+    {
+      "number": 45,
+      "segment_id": "11_reuse",
+      "start_ms": 221666,
+      "end_ms": 228148,
+      "text": "استخدمنا الذكاء الاصطناعي في\nالتطوير والصياغة، ووثقنا مساهمته."
+    },
+    {
+      "number": 46,
+      "segment_id": "11_reuse",
+      "start_ms": 228148,
+      "end_ms": 236320,
+      "text": "وتحققنا من الحسابات بمسار مستقل،\nومن ثبات الميزانية بالبنسات."
+    },
+    {
+      "number": 47,
+      "segment_id": "12_close",
+      "start_ms": 236320,
+      "end_ms": 239409,
+      "text": "مقترح أثر للجنة واضح:"
+    },
+    {
+      "number": 48,
+      "segment_id": "12_close",
+      "start_ms": 239409,
+      "end_ms": 243270,
+      "text": "اعتماد مقارنة محددة وقرار موثق،"
+    },
+    {
+      "number": 49,
+      "segment_id": "12_close",
+      "start_ms": 243270,
+      "end_ms": 247903,
+      "text": "وجمع الأدلة الناقصة قبل تغيير التمويل."
+    },
+    {
+      "number": 50,
+      "segment_id": "12_close",
+      "start_ms": 247903,
+      "end_ms": 254708,
+      "text": "الحزمة تضم اللوحة والكود\nوالبيانات والتقرير وسجل التحقق."
+    }
+  ]
+}

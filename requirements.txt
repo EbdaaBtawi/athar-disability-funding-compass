@@ -1,0 +1,4 @@
+# The interactive dashboard needs only the Python standard library (Python 3.10+).
+# These pinned packages are needed only to reproduce the original analysis
+# in files/athar_submission (run the scripts from that folder).
+-r files/athar_submission/requirements.txt

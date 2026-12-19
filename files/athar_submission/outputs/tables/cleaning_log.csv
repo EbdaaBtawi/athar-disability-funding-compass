@@ -1,0 +1,34 @@
+﻿step,field,affected_rows,reason,action
+01_headers,column_names,8065,Trailing header whitespace prevents exact joins; 1 changed header,'Beneficiary Location:Name ' -> 'Beneficiary Location:Name'
+02_text_normalization,grant_id,0,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,source_grant_id,0,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,title,93,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,description,820,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,currency,0,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,recipient_name,90,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,charity_number,0,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,company_number,1,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,recipient_id,0,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,postal_code,22,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,classification,517,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,beneficiary_region,6,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,funder_id,0,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,funder_name,0,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,programme,0,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,data_source,0,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+02_text_normalization,organisation_reference,0,Normalize Unicode/line-break/edge whitespace; preserve meaning and identifiers,No fuzzy entity merging
+03_category_mapping,classification,21,Source singular/plural spelling variant,Holiday Grant -> Holiday Grants
+04_dates,award_date,3187,Mixed Excel datetime cells and ISO text dates,Parse to ISO date; fail on nonempty unparsed values
+04_dates,last_modified,0,Mixed Excel datetime cells and ISO text dates,Parse to ISO date; fail on nonempty unparsed values
+05_numeric,amount_applied_gbp,5122,Preserve typed numerics and real missing values,No mean/median/zero imputation
+05_numeric,amount_awarded_gbp,8065,Preserve typed numerics and real missing values,No mean/median/zero imputation
+05_numeric,duration_months,8065,Preserve typed numerics and real missing values,No mean/median/zero imputation
+06_duplicates,all_columns,0,Check exact duplicate records,No removal needed
+07_request_review,amount_applied_gbp,930,Award above a published request may reflect amendment or reporting scope,"Retain both values; flag for contextual review, not an error or misconduct finding"
+07_outliers,amount_awarded_gbp,22,"Large grants may be genuine, programme-specific and multiyear",Flag for review; retain every source record
+08_duration,duration_months,1861,Zero duration can mark a supplementary/non-duration award,Retain zero; monthly normalized amount unavailable
+09_missing,amount_applied_gbp,2943,Missing does not mean zero or an invalid organisation,Retain missing; report by cohort; stable recipient_id remains the grouping key
+09_missing,charity_number,1436,Missing does not mean zero or an invalid organisation,Retain missing; report by cohort; stable recipient_id remains the grouping key
+09_missing,company_number,4162,Missing does not mean zero or an invalid organisation,Retain missing; report by cohort; stable recipient_id remains the grouping key
+10_recipients,recipient_id,3575,Multiple grants to the same institution are legitimate,Retain grant-level records; group by stable identifier when needed
+11_geography,beneficiary_region,300,National and multi-nation awards do not identify a local beneficiary area,Keep as explicit separate scope; do not apportion or geocode recipient headquarters

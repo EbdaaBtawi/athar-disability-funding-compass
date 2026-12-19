@@ -1,0 +1,20 @@
+{
+  "project_name_ar": "بوصلة تمويل الإعاقة",
+  "team_name_ar": "أثر",
+  "snapshot_date": "2026-10-30",
+  "source_sha256": "75d02623f2bc62073c299dfe65e077259ea888878c593099ff0dac0d4a401a4c",
+  "source_sheet": "Sheet1",
+  "core_programme": "Improving Lives",
+  "core_years": [
+    2018,
+    2024
+  ],
+  "scenario_alphas": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "main_alpha": 0.2,
+  "project_url": "https://athar-grants-20261030-c8d0.robust-stone-9022.chatgpt.site",
+  "x_post_url": "https://x.com/laammaa_h/status/2116256775334932872"
+}

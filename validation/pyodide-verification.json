@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "runtime": "Pyodide 0.27.7",
+  "cases": [
+    {
+      "request": {
+        "action": "overview",
+        "filters": {
+          "cohort": "core"
+        }
+      },
+      "kpi": {
+        "grants": 170,
+        "recipients": 133,
+        "amount_gbp": 23847100,
+        "request_known": 170,
+        "request_missing": 0,
+        "request_completeness": 1,
+        "zero_durations": 0,
+        "award_above_request": 59,
+        "national_grants": 7,
+        "national_amount_gbp": 1062100,
+        "top10_recipient_share": 0.16113909028770793,
+        "median_award_gbp": 141500
+      }
+    },
+    {
+      "request": {
+        "action": "overview",
+        "filters": {
+          "cohort": "period"
+        }
+      },
+      "kpi": {
+        "grants": 346,
+        "recipients": 244,
+        "amount_gbp": 31145951,
+        "request_known": 346,
+        "request_missing": 0,
+        "request_completeness": 1,
+        "zero_durations": 1,
+        "award_above_request": 75,
+        "national_grants": 11,
+        "national_amount_gbp": 2013300,
+        "top10_recipient_share": 0.14603182288445776,
+        "median_award_gbp": 90000
+      }
+    },
+    {
+      "request": {
+        "action": "overview",
+        "filters": {
+          "cohort": "scope"
+        }
+      },
+      "kpi": {
+        "grants": 834,
+        "recipients": 499,
+        "amount_gbp": 49218013,
+        "request_known": 448,
+        "request_missing": 386,
+        "request_completeness": 0.5371702637889688,
+        "zero_durations": 53,
+        "award_above_request": 82,
+        "national_grants": 38,
+        "national_amount_gbp": 4006410,
+        "top10_recipient_share": 0.10393613411415044,
+        "median_award_gbp": 42000
+      }
+    },
+    {
+      "request": {
+        "action": "overview",
+        "filters": {
+          "beneficiary_region": "South East"
+        }
+      },
+      "kpi": {
+        "grants": 22,
+        "recipients": 16,
+        "amount_gbp": 2768000,
+        "request_known": 22,
+        "request_missing": 0,
+        "request_completeness": 1,
+        "zero_durations": 0,
+        "award_above_request": 10,
+        "national_grants": 0,
+        "national_amount_gbp": 0,
+        "top10_recipient_share": 0.8112355491329479,
+        "median_award_gbp": 116350
+      }
+    },
+    {
+      "request": {
+        "action": "scenario",
+        "alpha": 10
+      },
+      "redistributed_gbp": 89861.96,
+      "checks": {
+        "exact_budget_conserved": true,
+        "national_fixed": true,
+        "independent_decimal_formula": true
+      }
+    },
+    {
+      "request": {
+        "action": "scenario",
+        "alpha": 20
+      },
+      "redistributed_gbp": 179723.92,
+      "checks": {
+        "exact_budget_conserved": true,
+        "national_fixed": true,
+        "independent_decimal_formula": true
+      }
+    },
+    {
+      "request": {
+        "action": "scenario",
+        "alpha": 30
+      },
+      "redistributed_gbp": 269585.89,
+      "checks": {
+        "exact_budget_conserved": true,
+        "national_fixed": true,
+        "independent_decimal_formula": true
+      }
+    }
+  ]
+}

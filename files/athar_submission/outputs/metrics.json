@@ -1,0 +1,90 @@
+{
+  "project_name_ar": "بوصلة تمويل الإعاقة",
+  "team_name_ar": "أثر",
+  "snapshot_date": "2026-10-30",
+  "data_country": "United Kingdom",
+  "currency": "GBP",
+  "source_url": "https://henrysmith.foundation/wp-content/uploads/2025/06/Henry-Smith-Charity-360Giving-Data-Jan-2012-July-2025.xlsx",
+  "registry_url": "https://grantnav.threesixtygiving.org/datasets/",
+  "source_sha256": "75d02623f2bc62073c299dfe65e077259ea888878c593099ff0dac0d4a401a4c",
+  "all_records": 8065,
+  "disability_records": 834,
+  "core_records": 170,
+  "disability_recipients": 499,
+  "classification_counts": {
+    "Disability": 515,
+    "Learning Disabilities": 319
+  },
+  "source_date_min": "2012-01-10",
+  "source_date_max": "2025-07-25",
+  "disability_amount_gbp": 49218013.0,
+  "core_amount_gbp": 23847100.0,
+  "core_years": [
+    2018,
+    2024
+  ],
+  "all_south_east_grant_share": 0.33573141486810554,
+  "core_south_east_grant_share": 0.12941176470588237,
+  "same_period_all_disability_records": 346,
+  "same_period_south_east_grant_share": 0.3236994219653179,
+  "same_period_south_east_amount_share": 0.14329246199610343,
+  "all_south_east_amount_share": 0.14965333931705044,
+  "core_south_east_amount_share": 0.1160728138851265,
+  "latest_2025_records": 51,
+  "latest_2025_all_supplement": true,
+  "latest_2025_amount_gbp": 202790.0,
+  "disability_zero_durations": 53,
+  "disability_missing_applied": 386,
+  "core_missing_applied": 0,
+  "core_award_above_published_request": 59,
+  "core_request_known_records": 170,
+  "core_observed_award_to_request_ratio": 1.002951392162298,
+  "core_concentration": {
+    "unique_recipients": 133,
+    "top_10_recipient_share": 0.16113909028770795,
+    "largest_recipient_share": 0.020388223305978503,
+    "hhi": 0.009271847028947133
+  },
+  "core_largest_region": "London",
+  "core_largest_region_amount_share": 0.1679784963370808,
+  "scenario_sensitivity": [
+    {
+      "alpha": 0.1,
+      "budget_gbp": 23847100.0,
+      "scenario_budget_gbp": 23847100.0,
+      "budget_difference_pence": 0,
+      "redistributed_gbp": 89861.96,
+      "max_absolute_change_pct": 3.0867580580446705,
+      "national_delta_gbp": 0.0
+    },
+    {
+      "alpha": 0.2,
+      "budget_gbp": 23847100.0,
+      "scenario_budget_gbp": 23847100.0,
+      "budget_difference_pence": 0,
+      "redistributed_gbp": 179723.92,
+      "max_absolute_change_pct": 6.17351745352414,
+      "national_delta_gbp": 0.0
+    },
+    {
+      "alpha": 0.3,
+      "budget_gbp": 23847100.0,
+      "scenario_budget_gbp": 23847100.0,
+      "budget_difference_pence": 0,
+      "redistributed_gbp": 269585.89,
+      "max_absolute_change_pct": 9.26027551156881,
+      "national_delta_gbp": 0.0
+    }
+  ],
+  "scenario_main_alpha": 0.2,
+  "retained_high_award_flags": 22,
+  "checks": {
+    "unique_grant_ids": true,
+    "source_unchanged": true,
+    "all_scenario_budgets_conserved": true,
+    "core_excludes_2025": true,
+    "zero_duration_rates_missing": true,
+    "national_scenario_allocation_fixed": true,
+    "no_rows_dropped": true
+  }
+}

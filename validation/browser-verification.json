@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "browser": "Chrome cloud browser",
+  "url": "https://athar-grants-20261030-c8d0.m-safwat3.chatgpt.site/dashboard/",
+  "checks": [
+    {
+      "case": "default",
+      "observed": {
+        "grants": 170,
+        "recipients": 133,
+        "amount_gbp": 23847100,
+        "request_completeness": 1
+      }
+    },
+    {
+      "case": "South East filter",
+      "observed": {
+        "grants": 22,
+        "recipients": 16,
+        "amount_gbp": 2768000
+      }
+    },
+    {
+      "case": "filtered CSV actually downloaded and parsed",
+      "rows": 22,
+      "sum_gbp": 2768000
+    },
+    {
+      "case": "Shallal search",
+      "rows": 3,
+      "recipients": 1,
+      "amount_gbp": 486200
+    },
+    {
+      "case": "scope quality",
+      "grants": 834,
+      "missing_requests": 386,
+      "zero_durations": 53
+    },
+    {
+      "case": "core intersect County",
+      "grants": 0,
+      "empty_state_visible": true
+    },
+    {
+      "case": "reset",
+      "grants": 170,
+      "restores_default": true
+    },
+    {
+      "case": "comparison story",
+      "shares_pct": [
+        32.4,
+        13.2,
+        12.9
+      ]
+    },
+    {
+      "case": "scenario 10/20/30",
+      "redistributed_gbp": [
+        89861.96,
+        179723.92,
+        269585.89
+      ],
+      "budget_delta": 0,
+      "national_delta": 0
+    },
+    {
+      "case": "scenario20 CSV actually downloaded and parsed",
+      "rows": 13,
+      "sum_gbp": 23847100,
+      "delta_gbp": 0,
+      "positive_deltas_gbp": 179723.92
+    }
+  ],
+  "boundary": "Observed interface states and actual downloaded CSV checks; no claim of exhaustive cross-browser testing or external human audit."
+}

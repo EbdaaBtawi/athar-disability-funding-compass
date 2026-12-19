@@ -1,0 +1,20 @@
+Synthetic Arabic narration
+
+The narration was generated locally with the standard facebook/mms-tts-ara
+checkpoint by Vineel Pratap et al., Meta AI. No person was asked to record a
+voice, and no voice cloning or impersonation was performed for this project.
+
+Model source: https://huggingface.co/facebook/mms-tts-ara
+Model revision: afba26a4b470f9ae64aeeea91b99f080dee410de
+Model license: Creative Commons Attribution-NonCommercial 4.0 International
+License URL: https://creativecommons.org/licenses/by-nc/4.0/
+Paper: Scaling Speech Technology to 1,000+ Languages (Pratap et al., 2023)
+https://arxiv.org/abs/2305.13516
+
+This use is for a noncommercial Athar hackathon data-analysis video. The
+checkpoint has not been relicensed. This notice does not grant permission for
+future commercial use. Source waveform was synthesized and may be resampled,
+trimmed, loudness normalized, and timed for the video.
+
+The model README is retained in MODEL_CARD.md. Exact downloaded file
+checksums are retained in model_provenance.json after a successful download.

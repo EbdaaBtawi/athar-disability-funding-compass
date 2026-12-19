@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "original_files_identical": 48,
+  "required_artifacts_present": [
+    "dashboard/index.html",
+    "dashboard/dashboard_core.py",
+    "dashboard/worker.mjs",
+    "dashboard/vendor/pyodide/pyodide.asm.wasm",
+    "dashboard/vendor/pyodide/python_stdlib.zip",
+    "files/phase2/athar-presentation.pptx",
+    "files/phase2/athar-presentation.pdf",
+    "files/phase2/athar-demo-ar.mp4",
+    "files/phase2/athar-executive-brief-ar.pdf",
+    "docs/RUBRIC_COVERAGE_AR.md",
+    "docs/AI_DISCLOSURE_AR.md",
+    "launch_athar.py"
+  ],
+  "relative_html_links_missing": [],
+  "presentation_slides": 12,
+  "video_seconds": 259.72,
+  "offline_runtime_bundled": true,
+  "late_request_in_public_bundle": false,
+  "boundary": "Static asset and package integrity verification; browser interaction observations are recorded separately."
+}

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "duration_seconds": 259.72,
+  "maximum_seconds": 300,
+  "size_bytes": 5479783,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "resolution": "1280x720",
+  "subtitle_track": "Arabic, optional mov_text; standalone SRT/VTT supplied",
+  "synthetic_voice_disclosed": true,
+  "visual_review": "Reviewed keyframes at intro, live dashboard filter and scenario sections and closing; corrected Arabic overlay shaping and GBP glyph coverage before final render.",
+  "sha256": "8e24a0a21bbef657e0090a097b64779be6580a9f9c20c3f302aec1b3834c9fbe",
+  "source_narration_seconds": 254.70775,
+  "opening_seconds": 2,
+  "closing_seconds": 3
+}

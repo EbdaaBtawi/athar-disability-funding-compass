@@ -1,0 +1,21 @@
+{
+  "full_track": "/workspace/scratch/274991604036/athar_phase2/audio_work/final/narration_full.wav",
+  "full_track_validation": {
+    "seconds": 254.70775,
+    "sample_rate": 48000,
+    "channels": 1,
+    "frame_count": 12225972,
+    "peak_dbfs": -1.4974284024669582,
+    "rms_dbfs": -16.161268695486854,
+    "clipped_samples": 0
+  },
+  "segment_count": 12,
+  "all_segments_zero_clipped_samples": true,
+  "full_track_seconds_matches_index": true,
+  "loudness_measurement": {
+    "integrated_lufs": -16.09,
+    "true_peak_dbtp": -1.5,
+    "loudness_range_lu": 3.4,
+    "method": "FFmpeg loudnorm independent analysis of final/narration_full.wav; input_* measurements"
+  }
+}

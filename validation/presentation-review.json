@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "slides": 12,
+  "max_slides": 15,
+  "review": "All 12 final PDF renders visually reviewed; readable Arabic RTL and no observed clipping; actual screenshot embedded on slide6",
+  "native_tables": [
+    3,
+    4,
+    8
+  ],
+  "native_charts": [
+    5,
+    7
+  ],
+  "validation_receipt": "athar-presentation.pptx.validation.json",
+  "application_boundary": "Exported and rendered using LibreOffice; structural OOXML/workbook validators passed. Native Microsoft PowerPoint opening was not performed."
+}

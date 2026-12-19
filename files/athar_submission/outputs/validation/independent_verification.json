@@ -1,0 +1,133 @@
+{
+  "status": "passed",
+  "checks_passed": 25,
+  "checks": [
+    {
+      "check": "original_source_hash",
+      "passed": true,
+      "detail": "Original source bytes match the frozen snapshot"
+    },
+    {
+      "check": "independent_cohort_counts",
+      "passed": true,
+      "detail": "Independent raw workbook counts: 8065 / 834 / 170"
+    },
+    {
+      "check": "disability_total_decimal",
+      "passed": true,
+      "detail": "Independent total GBP 49218013"
+    },
+    {
+      "check": "core_total_decimal",
+      "passed": true,
+      "detail": "Independent total GBP 23847100"
+    },
+    {
+      "check": "request_review_flag_count",
+      "passed": true,
+      "detail": "59 source comparisons flagged without changing source amounts"
+    },
+    {
+      "check": "grant_grain",
+      "passed": true,
+      "detail": "One row per unique grant ID; repeated recipient IDs remain legitimate"
+    },
+    {
+      "check": "all_rows_preserved",
+      "passed": true,
+      "detail": "No source grants were lost or duplicated"
+    },
+    {
+      "check": "all_award_values_preserved",
+      "passed": true,
+      "detail": "All 8065 source award amounts reconcile by grant ID"
+    },
+    {
+      "check": "no_request_imputation",
+      "passed": true,
+      "detail": "Missing source request amounts remain missing"
+    },
+    {
+      "check": "zero_duration_safety",
+      "passed": true,
+      "detail": "No division by zero or fabricated monthly rate"
+    },
+    {
+      "check": "independent_region_reconciliation",
+      "passed": true,
+      "detail": "Each region count and amount recomputed independently from raw source"
+    },
+    {
+      "check": "budget_conserved_alpha_0.1",
+      "passed": true,
+      "detail": "Same nominal GBP budget 23847100 to the penny"
+    },
+    {
+      "check": "national_fixed_alpha_0.1",
+      "passed": true,
+      "detail": "National-scope amount is unchanged"
+    },
+    {
+      "check": "independent_scenario_formula_alpha_0.1",
+      "passed": true,
+      "detail": "Independent Decimal formula agrees within one penny per region"
+    },
+    {
+      "check": "nonnegative_alpha_0.1",
+      "passed": true,
+      "detail": "No negative allocation"
+    },
+    {
+      "check": "budget_conserved_alpha_0.2",
+      "passed": true,
+      "detail": "Same nominal GBP budget 23847100 to the penny"
+    },
+    {
+      "check": "national_fixed_alpha_0.2",
+      "passed": true,
+      "detail": "National-scope amount is unchanged"
+    },
+    {
+      "check": "independent_scenario_formula_alpha_0.2",
+      "passed": true,
+      "detail": "Independent Decimal formula agrees within one penny per region"
+    },
+    {
+      "check": "nonnegative_alpha_0.2",
+      "passed": true,
+      "detail": "No negative allocation"
+    },
+    {
+      "check": "budget_conserved_alpha_0.3",
+      "passed": true,
+      "detail": "Same nominal GBP budget 23847100 to the penny"
+    },
+    {
+      "check": "national_fixed_alpha_0.3",
+      "passed": true,
+      "detail": "National-scope amount is unchanged"
+    },
+    {
+      "check": "independent_scenario_formula_alpha_0.3",
+      "passed": true,
+      "detail": "Independent Decimal formula agrees within one penny per region"
+    },
+    {
+      "check": "nonnegative_alpha_0.3",
+      "passed": true,
+      "detail": "No negative allocation"
+    },
+    {
+      "check": "2025_programme_gate",
+      "passed": true,
+      "detail": "2025 partial/supplement cohort is not mixed into the core programme"
+    },
+    {
+      "check": "complete_submission_files",
+      "passed": true,
+      "detail": "Every required submission artifact exists and is nonempty"
+    }
+  ],
+  "source_sha256": "75d02623f2bc62073c299dfe65e077259ea888878c593099ff0dac0d4a401a4c",
+  "method": "Independent openpyxl + Decimal reconciliation; CSV checks; scenario conservation"
+}
