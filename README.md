@@ -8,7 +8,7 @@ A data analytics project that helps a nonprofit grants committee review how disa
 
 *The interactive Arabic dashboard: filters, headline indicators, regional count/amount shares and commitments by award year for the 170-grant comparison cohort.*
 
-> **Qualified for the second stage of a data analytics hackathon** · Team Athar (two members) · Independent study on published open data. Not produced by, affiliated with, or endorsed by the funder.
+> **Qualified for the second stage of a data analytics hackathon** · Team Athar: Ebdaa Btawi & Lama Alhefzi · Independent study on published open data. Not produced by, affiliated with, or endorsed by the funder.
 
 **Quick links:** [Interactive dashboard (local)](#installation-and-usage) · [Hosted version from the submission](https://athar-grants-20261030-c8d0.m-safwat3.chatgpt.site/) · [Executive report, Arabic PDF](files/athar_submission/report/executive_report_ar.pdf) · [Presentation, PDF](files/phase2/athar-presentation.pdf) · [Demo video](files/phase2/athar-demo-ar.mp4) · [Arabic README](README_AR.md)
 
@@ -346,7 +346,7 @@ This README was also prepared with AI assistance from the project's own files, a
 
 ## Team and Hackathon Achievement
 
-- **Team:** Athar (أثر), two members.
+- **Team:** Athar (أثر): **Ebdaa Btawi** and **Lama Alhefzi**.
 - **Achievement:** qualified for the **second stage** of a data analytics hackathon. The stage-one package (analysis, report, AI log) is in `files/athar_submission/`; the second-stage additions (dashboard, presentation, executive brief, demo video) are in `dashboard/`, `files/phase2/` and `docs/`.
 - **Final-stage package date:** 20 November 2026.
 
